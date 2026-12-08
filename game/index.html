@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lantern Cup — 5-a-side soccer: 12 named players, 3 difficulties, 2 halves, pass chains, stamina sprints, set pieces, full match stats</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; padding: 0; background: #0b140d; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh; }
+  canvas { width: min(1280px, 100vw); height: auto; display: block; background: #17301f; }
+  #status { color: #b8c4b8; font: 12px system-ui, sans-serif; padding: 6px 0 0; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<div id="status">Lantern Cup — Ember Foxes vs Azure Herons · WASD move · SPACE shoot · CLICK pass · X forward pass · SHIFT sprint</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
